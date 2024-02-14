@@ -1,0 +1,577 @@
+config,instrument,timeframe,slow_EMA,net_profit,gross_profit,num_trades,avg_profit,avg_loss
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,233.0,-99459.53,156327.28,1516.0,406.04,-226.16
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,200.0,-99373.85,165659.04,1553.0,417.28000000000003,-229.27
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,144.0,-99411.29000000001,153248.31,1491.0,397.02,-228.65
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,100.0,-99372.62,161523.06,1516.0,409.96000000000004,-232.53
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,89.0,-99361.49,163483.26,1520.0,410.76,-234.26
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,55.0,-99416.44,161874.49,1503.0,418.54,-234.22
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,50.0,-99310.66,161519.34,1502.0,419.53000000000003,-233.51
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,5 min,34.0,-99315.01000000001,175170.57,1572.0,432.52,-235.21
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,233.0,-99641.68000000001,361109.95,1103.0,1176.25,-578.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,200.0,-99298.76000000001,376059.85000000003,1140.0,1164.27,-581.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,144.0,-99932.28,406770.88,1227.0,1155.6000000000001,-579.09
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,100.0,-99479.09,417760.18,1237.0,1232.33,-575.99
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,89.0,-99533.51000000001,424639.98,1239.0,1245.28,-583.71
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,55.0,-99826.1,398219.55,1169.0,1256.21,-584.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,50.0,-99847.86,402506.76,1176.0,1250.02,-588.24
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,15 min,34.0,-99299.82,352606.13,1066.0,1220.09,-581.6
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,233.0,-99857.26000000001,329834.57,813.0,1397.6000000000001,-744.7
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,200.0,-99864.43000000001,311091.55,759.0,1427.03,-759.62
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,144.0,-95586.53,369350.85000000003,875.0,1420.58,-756.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,100.0,-84680.58,390692.98,908.0,1463.27,-741.61
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,89.0,-71664.40000000001,400674.64,920.0,1489.5,-725.5600000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,55.0,-76434.63,433103.34,993.0,1463.19,-731.04
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,50.0,-67281.11,440704.07,1004.0,1473.93,-720.5500000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,30 min,34.0,-80348.12,463666.23,1057.0,1486.1100000000001,-730.22
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,233.0,-22065.49,264293.24,396.0,2081.05,-1064.53
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,200.0,-19468.78,264106.93,401.0,2047.3400000000001,-1042.56
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,144.0,-16818.48,274903.04,420.0,1963.5900000000001,-1041.8600000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,100.0,-20234.56,276351.75,424.0,1919.1100000000001,1059.34
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,89.0,-19854.46,279224.74,429.0,1912.5,-1056.82
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,55.0,-40113.4,307441.85000000003,472.0,1983.5,-1096.39
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,50.0,-21691.81,317444.17,483.0,1947.51,-1059.8
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,1 H,34.0,-7680.38,338765.67,507.0,1946.93,-1040.38
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,233.0,-17348.0,124155.34,120.0,3448.76,-1684.57
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,200.0,-16057.99,119452.75,120.0,3143.4900000000002,-1652.57
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,144.0,-52554.340000000004,114420.55,130.0,3092.4500000000003,-1795.43
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,100.0,-36668.590000000004,118806.27,131.0,2970.16,-1708.51
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,89.0,-38713.44,117678.8,131.0,2941.9700000000003,-1718.6000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,55.0,-24360.920000000002,126303.85,137.0,2687.32,-1674.05
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,50.0,-29233.91,131765.91,143.0,2803.53,-1677.08
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,4 H,34.0,-48319.16,134218.03,148.0,2855.7000000000003,-1807.3
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,233.0,-20180.56,40442.96,17.0,6740.49,-5511.2300000000005
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,200.0,-18861.260000000002,40442.96,18.0,6740.49,-4942.02
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,144.0,-12161.87,40482.51,17.0,5783.22,-5264.4400000000005
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,100.0,13521.94,65029.68,18.0,8128.71,-5150.77
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,89.0,-11002.14,40505.6,17.0,5786.51,-5150.77
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,55.0,-72086.59,33723.89,19.0,4817.7,-8817.54
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,50.0,-59569.380000000005,45989.22,21.0,5748.650000000001,-8119.89
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",Crude Oil,D,34.0,-23848.8,47062.92,20.0,7843.82,-5965.12
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,233.0,-99261.68000000001,178020.12,4364.0,167.0,-84.08
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,200.0,-99114.18000000001,177915.49,4371.0,166.12,-83.95
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,144.0,-99049.05,183376.58000000002,4473.0,162.57,-84.43
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,100.0,-99055.52,183099.31,4438.0,164.95000000000002,-84.78
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,89.0,-99019.97,183905.25,4459.0,163.04,-84.94
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,55.0,-99022.81,182837.73,4439.0,164.72,-84.67
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,50.0,-98977.44,181095.85,4396.0,164.18,-85.05
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,5 min,34.0,-98955.83,180740.2,4381.0,165.21,-85.09
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,233.0,-49816.06,125084.35,1663.0,271.33,-145.51
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,200.0,-52816.74,126112.92,1681.0,273.56,-146.66
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,144.0,-50152.3,132055.38,1732.0,273.41,-145.88
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,100.0,-48531.56,135595.02,1770.0,276.72,-143.85
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,89.0,-49530.12,136169.59,1783.0,276.21,-143.95000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,55.0,-53256.12,141013.22,1836.0,272.75,-147.29
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,50.0,-53885.31,141487.84,1849.0,274.73,-146.46
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,15 min,34.0,-58678.42,143845.91,1912.0,267.87,-147.29
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,233.0,-35195.16,87082.55,830.0,385.32,-202.45000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,200.0,-35728.47,90068.12,843.0,389.91,205.55
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,144.0,-35210.94,94172.95,863.0,379.73,-210.38
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,100.0,-38415.03,100554.1,913.0,386.75,-212.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,89.0,-38778.83,102272.85,925.0,390.0,-212.75
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,55.0,-38426.1,108448.45,980.0,390.1,-209.22
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,50.0,-36314.03,109212.14,987.0,388.66,-206.13
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,30 min,34.0,-40692.96,109926.69,1010.0,383.02,-208.33
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,233.0,-18477.350000000002,69950.1,424.0,559.6,-295.74
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,200.0,-17385.91,71498.48,429.0,558.58,-295.3
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,144.0,-23785.86,70688.79000000001,445.0,547.98,-298.97
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,100.0,-22032.84,77807.27,461.0,563.82,-309.1
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,89.0,-19582.45,79672.53,461.0,565.0500000000001,-310.17
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,55.0,-23210.93,84358.88,500.0,540.76,-312.7
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,50.0,-21469.94,83399.83,499.0,527.85,-307.54
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,1 H,34.0,-23921.77,90970.16,541.0,551.33,-305.3
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,233.0,-207.23000000000002,42698.590000000004,104.0,1123.65,-650.09
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,200.0,-1575.91,41377.78,103.0,1149.38,-641.1
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,144.0,2023.95,44487.56,109.0,1034.59,-643.39
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,100.0,-4144.96,43389.86,114.0,1009.07,-669.5
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,89.0,-10414.2,41481.93,118.0,1091.63,-648.7
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,55.0,-7062.35,48218.48,127.0,1071.52,-647.16
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,50.0,-8463.68,43475.87,130.0,945.13,-618.33
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,4 H,34.0,-10759.86,46664.05,135.0,1014.44,-645.21
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,233.0,-2270.79,207.25,4.0,207.25,-826.01
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,200.0,-2467.35,207.25,4.0,207.25,-891.53
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,144.0,-1910.27,207.25,4.0,207.25,-705.84
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,100.0,-1404.38,589.37,4.0,294.69,-996.88
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,89.0,-2927.57,1584.27,5.0,792.29,-1503.97
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,55.0,-1984.21,2282.34,5.0,760.78,-2133.57
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,50.0,-4788.21,2063.78,6.0,687.9300000000001,-2284.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",EURUSD,D,34.0,-2461.46,2129.66,5.0,709.89,-2295.56
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,233.0,-98886.28,165384.82,3136.0,215.91,-111.51
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,200.0,-99047.5,176383.62,3217.0,223.27,-113.49000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,144.0,-99003.56,166626.14,3132.0,214.17000000000002,-112.84
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,100.0,-98954.96,185209.26,3273.0,226.69,-115.7
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,89.0,-98928.46,187037.06,3275.0,226.99,-116.67
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,55.0,-99026.64,190422.24,3299.0,230.81,-117.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,50.0,-99023.34,191574.58000000002,3316.0,229.98000000000002,-117.04
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,5 min,34.0,-99019.7,195502.16,3403.0,227.59,-115.77
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,233.0,-73639.3,173548.68,1795.0,378.1,-185.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,200.0,-70154.88,177925.04,1819.0,374.58,-184.58
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,144.0,-63550.46,186301.98,1843.0,374.0,-185.76
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,100.0,-60892.04,197732.88,1905.0,375.2,-187.68
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,89.0,-62405.04,200193.04,1933.0,379.15000000000003,-186.9
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,55.0,-63677.04,209609.22,1987.0,390.33,-188.47
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,50.0,-58779.200000000004,210109.68,1977.0,388.37,-187.25
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,15 min,34.0,-63550.72,216034.68,2037.0,392.08,-188.15
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,233.0,-33589.96,130399.1,848.0,525.8,-273.32
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,200.0,-37024.04,133492.78,876.0,533.97,-272.39
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,144.0,-44365.5,138033.9,932.0,516.98,-274.28000000000003
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,100.0,-50633.44,144655.80000000002,984.0,520.34,-276.61
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,89.0,-47170.340000000004,147749.94,991.0,523.94,-274.92
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,55.0,-40489.16,156487.5,1030.0,506.43,-273.2
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,50.0,-39440.840000000004,158964.5,1042.0,511.14,-271.42
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,30 min,34.0,-48921.54,164662.02,1096.0,503.55,-277.74
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,233.0,-9348.380000000001,105644.8,426.0,812.65,-388.49
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,200.0,-9650.48,105308.1,430.0,791.79,-387.07
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,144.0,-14277.78,109456.46,447.0,793.16,-400.32
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,100.0,-20248.32,110113.88,473.0,749.07,-399.88
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,89.0,-25401.56,111828.32,488.0,750.53,-404.81
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,55.0,-27515.34,118480.36,528.0,764.39,-391.41
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,50.0,-36614.520000000004,115017.02,542.0,737.29,-392.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,1 H,34.0,-44612.32,116171.7,573.0,730.64,-388.37
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,233.0,-10925.42,42553.88,102.0,1372.71,-753.23
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,200.0,-6153.72,45683.520000000004,104.0,1473.66,-710.1
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,144.0,-5047.46,44079.44,102.0,1335.74,-711.98
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,100.0,-5104.96,48630.0,110.0,1279.74,-746.32
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,89.0,-16696.8,42514.72,108.0,1214.71,-811.12
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,55.0,-16897.46,51777.06,125.0,1204.1200000000001,-837.49
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,50.0,-15617.9,53899.22,125.0,1253.47,-847.77
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,4 H,34.0,-8022.04,57885.46,128.0,1378.23,-766.37
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,233.0,-3875.02,2416.32,5.0,1208.16,-2097.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,200.0,-2168.9,3187.12,5.0,1593.56,-1785.3400000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,144.0,-4306.1,1829.04,4.0,914.52,-3067.57
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,100.0,2679.48,2728.96,3.0,1364.48,-49.480000000000004
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,89.0,2558.8,2608.28,3.0,1304.14,-49.480000000000004
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,55.0,1183.8600000000001,5398.400000000001,4.0,1799.47,-4214.54
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,50.0,-432.22,4472.0,4.0,1490.67,-4904.22
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",GBPUSD,D,34.0,5605.4800000000005,5605.4800000000005,3.0,1868.49,0.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,233.0,1110.47,87671.06,5183.0,56.78,-23.79
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,200.0,1482.82,88330.52,5179.0,56.95,-23.94
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,144.0,2389.75,88171.51,5141.0,56.45,-23.97
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,100.0,2037.41,87656.74,5046.0,56.99,-24.41
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,89.0,1504.75,87503.15000000001,5014.0,57.42,-24.64
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,55.0,2052.61,87110.91,4897.0,57.88,-25.080000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,50.0,1760.68,87456.75,4893.0,57.88,-25.34
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,5 min,34.0,1485.92,88759.65000000001,4940.0,58.160000000000004,-25.560000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,233.0,2596.55,55227.56,1627.0,107.87,-47.2
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,200.0,1665.79,55880.14,1670.0,105.43,-47.56
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,144.0,2807.11,59058.28,1747.0,107.18,-47.03
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,100.0,3248.46,62445.78,1831.0,107.48,-47.36
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,89.0,2328.21,63199.17,1858.0,107.3,-47.97
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,55.0,1599.8700000000001,66097.21,1965.0,109.07000000000001,-47.46
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,50.0,1540.67,66178.1,1968.0,109.75,-47.35
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,15 min,34.0,2395.6,67829.46,1983.0,110.29,-47.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,233.0,480.0,38946.91,812.0,149.8,-69.69
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,200.0,1446.63,40094.29,828.0,150.73,-68.77
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,144.0,2691.56,41560.22,847.0,143.81,-69.66
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,100.0,699.72,43029.92,892.0,146.36,-70.79
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,89.0,1903.97,44404.98,901.0,146.55,-71.07000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,55.0,1816.8400000000001,47733.87,968.0,145.53,-71.75
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,50.0,1589.45,48865.54,986.0,147.63,-72.18
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,30 min,34.0,3543.85,52378.24,1050.0,147.54,-70.27
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,233.0,2666.54,29022.78,401.0,211.85,-99.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,200.0,2577.11,28812.010000000002,403.0,210.31,-98.63
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,144.0,1109.6100000000001,30452.62,431.0,204.38,-104.05
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,100.0,1937.47,31266.33,445.0,194.20000000000002,-103.27
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,89.0,-447.03000000000003,30248.66,449.0,190.24,-105.85000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,55.0,1857.73,32638.89,472.0,184.4,-104.34
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,50.0,2045.95,33468.75,483.0,188.03,-103.03
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,1 H,34.0,1517.13,34790.6,513.0,190.11,-100.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,233.0,379.32,15037.1,119.0,375.93,-185.54
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,200.0,1015.63,14898.03,117.0,382.0,-177.98
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,144.0,-478.16,14768.11,122.0,360.2,-188.23
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,100.0,250.4,16376.36,127.0,390.85,-191.98000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,89.0,-408.78000000000003,16443.53,130.0,382.41,-193.70000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,55.0,-2669.82,17100.45,140.0,356.26,-214.89000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,50.0,-1639.6200000000001,17616.59,140.0,352.33,-213.96
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,4 H,34.0,-3051.38,17899.38,153.0,357.99,-203.41
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,233.0,839.15,6859.2300000000005,16.0,857.4,-752.51
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,200.0,3711.48,7310.53,16.0,913.82,-449.88
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,144.0,3779.29,7534.58,16.0,941.82,-469.41
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,100.0,2722.27,6952.400000000001,17.0,869.0500000000001,-470.01
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,89.0,2546.92,6607.93,17.0,825.99,-451.22
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,55.0,1245.56,7396.56,21.0,821.84,-512.58
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,50.0,-1675.25,5804.54,22.0,644.95,-575.37
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",NAZDAQ,D,34.0,-2711.96,5520.6900000000005,24.0,690.09,-514.54
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,233.0,-858.08,19712.84,5212.0,13.06,-5.5600000000000005
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,200.0,-1036.31,19721.74,5236.0,12.97,-5.59
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,144.0,-913.59,19688.65,5191.0,12.97,-5.61
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,100.0,-704.89,19606.260000000002,5079.0,12.99,-5.69
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,89.0,-698.11,19602.170000000002,5052.0,13.030000000000001,-5.72
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,55.0,-788.85,19594.03,4973.0,13.07,-5.87
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,50.0,-840.98,19612.15,4961.0,13.07,-5.91
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,5 min,34.0,-994.75,19919.86,5009.0,13.120000000000001,-5.99
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,233.0,-558.5600000000001,12046.77,1657.0,23.81,-10.950000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,200.0,-466.27,12297.1,1696.0,23.42,-10.9
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,144.0,-458.37,12890.95,1760.0,23.650000000000002,-10.99
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,100.0,-254.71,13658.85,1856.0,23.75,-10.86
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,89.0,-142.27,14081.130000000001,1885.0,24.04,-10.88
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,55.0,328.41,14637.710000000001,1958.0,23.8,-10.65
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,50.0,128.51,14704.130000000001,1977.0,23.75,-10.73
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,15 min,34.0,331.36,15169.19,2004.0,23.81,-10.85
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,233.0,-183.27,8580.35,800.0,33.13,-16.2
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,200.0,-391.07,8661.93,826.0,33.84,-15.88
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,144.0,-516.25,8842.66,858.0,32.99,-15.860000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,100.0,-159.28,9582.800000000001,905.0,34.25,-15.56
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,89.0,-93.05,9878.95,920.0,34.910000000000004,-15.65
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,55.0,-116.69,10629.58,986.0,34.62,-15.83
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,50.0,-207.11,10742.02,996.0,34.65,-15.96
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,30 min,34.0,41.64,11384.41,1057.0,34.09,-15.69
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,233.0,-506.45,5948.05,423.0,44.39,-22.330000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,200.0,-516.64,5964.88,425.0,42.61,-22.740000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,144.0,-250.57,6443.9800000000005,430.0,46.36,-23.01
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,100.0,-449.99,6734.6900000000005,456.0,45.81,-23.25
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,89.0,-625.64,6764.13,463.0,45.7,-23.46
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,55.0,-478.83,7193.53,494.0,44.13,-23.18
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,50.0,-700.5600000000001,7114.03,495.0,42.86,-23.75
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,1 H,34.0,-997.0400000000001,7496.99,534.0,44.1,-23.34
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,233.0,-162.5,3338.6,110.0,90.23,-47.96
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,200.0,-166.41,3382.42,112.0,93.96000000000001,-46.7
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,144.0,-366.61,3381.2400000000002,118.0,86.7,-47.44
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,100.0,-768.4200000000001,3417.7400000000002,125.0,79.48,-51.050000000000004
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,89.0,-929.57,3434.42,127.0,79.87,-51.95
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,55.0,-824.2,3527.1800000000003,133.0,76.68,-50.02
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,50.0,-1056.47,3331.7400000000002,133.0,75.72,-49.31
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,4 H,34.0,-1464.72,3694.16,147.0,82.09,-50.58
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,233.0,329.41,1154.31,15.0,144.29,-117.84
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,200.0,307.57,1059.68,15.0,132.46,-107.44
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,144.0,406.99,1295.93,17.0,161.99,-98.77
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,100.0,318.98,1371.79,18.0,137.18,-131.6
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,89.0,242.74,1302.79,18.0,144.75,-117.78
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,55.0,79.25,1064.66,19.0,152.09,-82.12
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,50.0,16.22,1064.66,19.0,152.09,-87.37
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",S&P500,D,34.0,-265.09000000000003,970.66,21.0,121.33,-95.06
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,233.0,-98766.43000000001,203385.76,1807.0,463.29,-220.87
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,200.0,-98406.57,202895.76,1778.0,466.43,-224.35
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,144.0,-98722.43000000001,201003.09,1745.0,464.21000000000004,-228.45000000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,100.0,-98633.8,200234.67,1724.0,456.66,-230.96
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,89.0,-98821.01000000001,199483.01,1716.0,463.84000000000003,-232.14000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,55.0,-98766.79000000001,201208.89,1706.0,472.32,-234.36
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,50.0,-98768.93000000001,202521.75,1704.0,472.08,-236.31
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,5 min,34.0,-98405.51000000001,206922.7,1737.0,464.99,-236.32
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,233.0,-98277.19,360961.12,1517.0,916.14,-408.94
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,200.0,-98335.75,373634.86,1568.0,929.44,-404.78000000000003
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,144.0,-87327.05,450307.7,1797.0,944.04,-407.3
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,100.0,-99217.49,420783.24,1739.0,930.94,-404.04
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,89.0,-99876.31,429415.02,1768.0,929.47,-405.28000000000003
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,55.0,-98470.92,432276.06,1771.0,947.97,-403.61
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,50.0,-98417.6,366103.75,1549.0,910.71,-404.99
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,15 min,34.0,-98901.07,356442.98,1512.0,911.62,-406.19
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,233.0,-37289.64,329072.21,936.0,1280.44,-539.5600000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,200.0,-46584.22,329505.56,959.0,1277.15,-536.5
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,144.0,-56085.840000000004,336782.32,992.0,1247.34,-544.14
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,100.0,-98192.81,301960.07,960.0,1207.84,-563.6
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,89.0,-83483.63,345927.67,1066.0,1213.43,-549.69
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,55.0,-64825.49,388783.2,1139.0,1226.45,-551.84
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,50.0,-66379.32,398080.47000000003,1174.0,1228.64,-546.42
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,30 min,34.0,-74896.38,422292.42,1246.0,1249.39,-547.5600000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,233.0,936.4300000000001,245461.6,479.0,1716.51,-727.75
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,200.0,-4105.42,251755.6,489.0,1785.5,-735.23
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,144.0,-110.68,261754.78,501.0,1817.74,-733.52
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,100.0,-4971.68,273499.67,521.0,1847.97,-746.57
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,89.0,-5023.62,272278.33,522.0,1827.3700000000001,-743.44
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,55.0,-1631.93,291273.11,561.0,1797.98,-734.1
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,50.0,-8314.45,292983.19,572.0,1775.66,-740.29
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,1 H,34.0,-17405.29,299220.08,598.0,1791.74,-734.63
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,233.0,12680.74,125707.63,115.0,3223.27,-1487.2
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,200.0,14823.41,123747.63,114.0,3344.53,-1414.6000000000001
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,144.0,17333.41,133469.63,119.0,3336.7400000000002,-1470.08
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,100.0,19305.56,140930.74,121.0,3437.34,-1520.31
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,89.0,17408.07,146793.35,125.0,3580.33,-1540.3
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,55.0,13720.62,159028.53,132.0,3457.14,-1689.63
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,50.0,10549.76,161117.93,137.0,3428.04,-1672.98
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,4 H,34.0,19038.93,181421.21,150.0,3557.28,-1640.23
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,233.0,-39629.65,25296.81,22.0,4216.13,-4057.9
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,200.0,-25600.06,31419.8,21.0,4488.54,-4072.0
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,144.0,-27142.23,33108.44,22.0,4138.55,-4303.62
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,100.0,-10796.460000000001,40719.87,22.0,5089.9800000000005,-3679.7400000000002
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,89.0,-18227.77,40819.1,22.0,5102.39,-4217.63
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,55.0,-9267.27,44738.6,22.0,4970.96,-4154.3
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,50.0,-7521.8,45317.71,22.0,4531.77,-4403.29
+"100,000 $/ 1 lot / no SL/ no TP/ From 2021.01.01 to 2023.12.21/ data quality 83%
+ Ultimatetrendfollowing 8/21/?",XAUUSD,D,34.0,-15715.35,44650.950000000004,25.0,5581.37,-3550.96
